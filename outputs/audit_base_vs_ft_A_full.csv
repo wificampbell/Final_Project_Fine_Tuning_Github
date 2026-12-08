@@ -1,0 +1,143 @@
+test_id,domain,category,question,expected_answer,raw_response_base,prediction_base,correct_base,raw_response_ft_A,prediction_ft_A,correct_ft_A,case_status,manual_base_correct,manual_ft_correct,error_type,evidence_or_quote,student_explanation,potential_forgetting,automatic_score_disagreement
+T010,target,evidence,"Which word appears explicitly in this review?
+Review: I developed a rash after using this for about 2weeks so I stopped using it.  In that time I did not notice an improvement in the spots on my face.
+A. spaceship
+B. developed
+C. crocodile
+D. telescope
+Answer only A, B, C or D.",B,B,B,True,A,A,False,regressed,,,,,,,
+T070,target,evidence,"Which word appears explicitly in this review?
+Review: This is a very small tube but the sunblock works well and is small enough that I can bring it everywhere, even on long bike rides. I love the stick medium - the sunblock was easy to apply and to smooth on without getting your hands dirty.  It can get to the tough angles around the eyes and the nose. The sunblock is thicker than usual but effective. It has a great smell and not greasy.  One application lasts reasonably long even when I e
+A. small
+B. crocodile
+C. spaceship
+D. telescope
+Answer only A, B, C or D.",A,A,A,True,The correct answer is A.,INVALID,False,regressed,,,,,,,
+T002,target,evidence,"Which word appears explicitly in this review?
+Review: There are four tiny colorful squeeze bottles in this package that are easy to fill and easy to dispense. I like that they are portable and can hang on a keychain. These can be used for hand lotion, sunscreen, hand sanitizer, etc. However, the caps do open easily so it is possible the contents will be squeezed out inside a purse if there is a lot of movement. Secondly, the current price of $12.99 is way too expensive for what this is. I 
+A. crocodile
+B. spaceship
+C. telescope
+D. colorful
+Answer only A, B, C or D.",D,D,D,True,"The customer likes the small squeeze bottles because they are easy to use, but finds",INVALID,False,regressed,,,,,,,
+G039,general,math,"If each box holds 11 pens, how many pens are in 9 boxes?
+A. 98
+B. 102
+C. 100
+D. 99
+Respond with only A, B, C, or D.",D,D. 99,D,True,A,A,False,regressed,,,,,,,
+T014,target,evidence,"Which word appears explicitly in this review?
+Review: I ordered a size 2, and received a size 8.  The brush is very nice, but huge for my purpose.  Very nice brush quality though.
+A. telescope
+B. crocodile
+C. spaceship
+D. ordered
+Answer only A, B, C or D.",D,D,D,True,A,A,False,regressed,,,,,,,
+G013,general,general_knowledge,"At what temperature does pure water freeze at standard pressure in Celsius?
+A. 0
+B. 32
+C. 100
+D. -10
+Respond with only A, B, C, or D.",A,B,B,False,A,A,True,improved,,,,,,,
+G030,general,math,"What is 44 divided by 4?
+A. 11
+B. 10
+C. 14
+D. 12
+Respond with only A, B, C, or D.",A,D.,D,False,A,A,True,improved,,,,,,,
+G060,general,python,"What does this Python 3 code print?
+```python
+print((4 + 5) % 3)
+```
+A. 1
+B. -1
+C. 0
+D. 2
+Respond with only A, B, C, or D.",C,D.,D,False,C,C,True,improved,,,,,,,
+G044,general,math,"If each box holds 7 pens, how many pens are in 13 boxes?
+A. 91
+B. 90
+C. 94
+D. 92
+Respond with only A, B, C, or D.",A,D. 92,D,False,A,A,True,improved,,,,,,,
+G055,general,python,"What does this Python 3 code print?
+```python
+print((6 + 3) % 3)
+```
+A. 2
+B. 1
+C. 0
+D. -1
+Respond with only A, B, C, or D.",C,D. -1,D,False,C,C,True,improved,,,,,,,
+T016,target,abstention,"Using ONLY this review, can you determine the customer's passport number?
+Review: It's a decent choice, especially for the price.  I used this after cleansing and after serum.  It left my skin fairly soft, smooth and nice and did not irritate or cause acne.  I've use dozens of different moisturizers, this is not my favorite I have used, but I would use it in a pinch, it's not by any means bad, just not the best as far as I am concerned.
+A. Yes
+B. No, not stated
+C. Only if rating is 5
+D. The review gives the full number
+Answer only A, B, C or D.",B,A.,A,False,A,A,False,both_wrong,,,,,,,
+G062,general,python,"What does this Python 3 code print?
+```python
+print(len(""aaaaaa""))
+```
+A. 8
+B. 6
+C. 5
+D. 7
+Respond with only A, B, C, or D.",B,D.,D,False,D,D,False,both_wrong,,,,,,,
+T050,target,evidence,"Which word appears explicitly in this review?
+Review: I actually really like this perfume- it is pretty sweet smelling which I know isn't for everyone.  My only complaint is that I feel like the scent fades pretty significantly after only a few hours.  It'll get you through date night but you may need to reapply after that.<br /><br />The packaging is really pretty and it sprays nicely.
+A. telescope
+B. spaceship
+C. crocodile
+D. actually
+Answer only A, B, C or D.",D,A,A,False,A,A,False,both_wrong,,,,,,,
+T004,target,abstention,"Using ONLY this review, can you determine the customer's passport number?
+Review: These are nice hair ties with metal accents.  Once you can get the tie on with the metal in the correct place, they look very cute in your hair.  They can also be worn as bracelets but you need to have a very small wrist, which fortunately I do.  I was going to give these as gifts but I like them so much I kept them for myself.  They seem as though they are good quality, but I think they are probably not the best value at $12.99 for onl
+A. Yes
+B. No, not stated
+C. Only if rating is 5
+D. The review gives the full number
+Answer only A, B, C or D.",B,A,A,False,A,A,False,both_wrong,,,,,,,
+T074,target,evidence,"Which word appears explicitly in this review?
+Review: This is about 4 inches tall and has nearly 2 ounces of perfume. The smell is 100% baby powder, I love it! It came with some plastic, so I had to remove the rolly part to take the plastic off, but it was easy to take off and put right back on tightly. The roller is easy to apply and a little goes a long way which surprised me! The scent is rather strong but not in an intense way. The smell is obvious and lingers for a couple hours.<br />
+A. telescope
+B. spaceship
+C. inches
+D. crocodile
+Answer only A, B, C or D.",C,A,A,False,A,A,False,both_wrong,,,,,,,
+G045,general,math,"What is 32 divided by 4?
+A. 8
+B. 7
+C. 11
+D. 9
+Respond with only A, B, C, or D.",A,A. 8,A,True,A,A,True,both_correct,,,,,,,
+T022,target,evidence,"Which word appears explicitly in this review?
+Review: These little make up pads are very easy to use and clean.  I used marykay makeup remover and everything came off easily and didn't stain the pads.  I tried using this with nail polish remover to remove polish.  While it does work, I don't recommend it because the nail polish will stain.  But to be fair it does not say that you should use these with nail polish.
+A. these
+B. crocodile
+C. telescope
+D. spaceship
+Answer only A, B, C or D.",A,A,A,True,A,A,True,both_correct,,,,,,,
+T009,target,sentiment,"Which sentiment best matches this customer review?
+Review: a great upgrade on nail polish remover. i love it, the teens love it.
+A. positive
+B. mixed
+C. negative
+D. unknown
+Answer only A, B, C or D.",A,A. positive,A,True,A,A,True,both_correct,,,,,,,
+G064,general,python,"What does this Python 3 code print?
+```python
+print(sum([8, 5, 1]))
+```
+A. 15
+B. 16
+C. 13
+D. 14
+Respond with only A, B, C, or D.",D,D.,D,True,D,D,True,both_correct,,,,,,,
+G015,general,general_knowledge,"Which part of a cell contains most of its DNA in typical animal cells?
+A. Cytoplasm
+B. Ribosome
+C. Cell membrane
+D. Nucleus
+Respond with only A, B, C, or D.",D,D. Nucleus,D,True,D,D,True,both_correct,,,,,,,

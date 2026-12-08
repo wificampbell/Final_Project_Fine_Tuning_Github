@@ -1,0 +1,196 @@
+prompt,completion,category,source_id,group_id
+Calculate 2 + 1. Give the final number.,3,math,MATH-0,math-B-math-0
+Calculate 4 + 15. Give the final number.,19,math,MATH-2,math-B-math-2
+Calculate 6 + 12. Give the final number.,18,math,MATH-4,math-B-math-4
+Calculate 8 + 9. Give the final number.,17,math,MATH-6,math-B-math-6
+Calculate 10 + 6. Give the final number.,16,math,MATH-8,math-B-math-8
+Calculate 12 + 3. Give the final number.,15,math,MATH-10,math-B-math-10
+Calculate 14 + 17. Give the final number.,31,math,MATH-12,math-B-math-12
+Calculate 16 + 14. Give the final number.,30,math,MATH-14,math-B-math-14
+Calculate 18 + 11. Give the final number.,29,math,MATH-16,math-B-math-16
+Calculate 20 + 8. Give the final number.,28,math,MATH-18,math-B-math-18
+Calculate 2 + 5. Give the final number.,7,math,MATH-20,math-B-math-20
+Calculate 4 + 2. Give the final number.,6,math,MATH-22,math-B-math-22
+Calculate 6 + 16. Give the final number.,22,math,MATH-24,math-B-math-24
+Calculate 8 + 13. Give the final number.,21,math,MATH-26,math-B-math-26
+Calculate 10 + 10. Give the final number.,20,math,MATH-28,math-B-math-28
+Calculate 12 + 7. Give the final number.,19,math,MATH-30,math-B-math-30
+Calculate 14 + 4. Give the final number.,18,math,MATH-32,math-B-math-32
+Calculate 16 + 1. Give the final number.,17,math,MATH-34,math-B-math-34
+Calculate 18 + 15. Give the final number.,33,math,MATH-36,math-B-math-36
+Calculate 20 + 12. Give the final number.,32,math,MATH-38,math-B-math-38
+Calculate 2 + 9. Give the final number.,11,math,MATH-40,math-B-math-40
+Calculate 4 + 6. Give the final number.,10,math,MATH-42,math-B-math-42
+Calculate 6 + 3. Give the final number.,9,math,MATH-44,math-B-math-44
+Calculate 8 + 17. Give the final number.,25,math,MATH-46,math-B-math-46
+Calculate 10 + 14. Give the final number.,24,math,MATH-48,math-B-math-48
+Calculate 13 + 1. Give the final number.,14,math,MATH-51,math-B-math-51
+Calculate 15 + 15. Give the final number.,30,math,MATH-53,math-B-math-53
+Calculate 17 + 12. Give the final number.,29,math,MATH-55,math-B-math-55
+Calculate 19 + 9. Give the final number.,28,math,MATH-57,math-B-math-57
+Calculate 21 + 6. Give the final number.,27,math,MATH-59,math-B-math-59
+Calculate 3 + 3. Give the final number.,6,math,MATH-61,math-B-math-61
+Calculate 5 + 17. Give the final number.,22,math,MATH-63,math-B-math-63
+Calculate 7 + 14. Give the final number.,21,math,MATH-65,math-B-math-65
+Calculate 9 + 11. Give the final number.,20,math,MATH-67,math-B-math-67
+Calculate 11 + 8. Give the final number.,19,math,MATH-69,math-B-math-69
+Calculate 13 + 5. Give the final number.,18,math,MATH-71,math-B-math-71
+Calculate 15 + 2. Give the final number.,17,math,MATH-73,math-B-math-73
+Calculate 17 + 16. Give the final number.,33,math,MATH-75,math-B-math-75
+Calculate 19 + 13. Give the final number.,32,math,MATH-77,math-B-math-77
+Calculate 21 + 10. Give the final number.,31,math,MATH-79,math-B-math-79
+Calculate 3 + 7. Give the final number.,10,math,MATH-81,math-B-math-81
+Calculate 5 + 4. Give the final number.,9,math,MATH-83,math-B-math-83
+Calculate 7 + 1. Give the final number.,8,math,MATH-85,math-B-math-85
+Calculate 9 + 15. Give the final number.,24,math,MATH-87,math-B-math-87
+Calculate 11 + 12. Give the final number.,23,math,MATH-89,math-B-math-89
+Calculate 13 + 9. Give the final number.,22,math,MATH-91,math-B-math-91
+Calculate 15 + 6. Give the final number.,21,math,MATH-93,math-B-math-93
+Calculate 17 + 3. Give the final number.,20,math,MATH-95,math-B-math-95
+Calculate 19 + 17. Give the final number.,36,math,MATH-97,math-B-math-97
+Calculate 21 + 14. Give the final number.,35,math,MATH-99,math-B-math-99
+What is the output of Python code `print(1 * 2)`?,2,python,PY-0,python-B-py-0
+What is the output of Python code `print(2 * 2)`?,4,python,PY-1,python-B-py-1
+What is the output of Python code `print(3 * 2)`?,6,python,PY-2,python-B-py-2
+What is the output of Python code `print(4 * 2)`?,8,python,PY-3,python-B-py-3
+What is the output of Python code `print(5 * 2)`?,10,python,PY-4,python-B-py-4
+What is the output of Python code `print(6 * 2)`?,12,python,PY-5,python-B-py-5
+What is the output of Python code `print(7 * 2)`?,14,python,PY-6,python-B-py-6
+What is the output of Python code `print(8 * 2)`?,16,python,PY-7,python-B-py-7
+What is the output of Python code `print(9 * 2)`?,18,python,PY-8,python-B-py-8
+What is the output of Python code `print(10 * 2)`?,20,python,PY-9,python-B-py-9
+What is the output of Python code `print(11 * 2)`?,22,python,PY-10,python-B-py-10
+What is the output of Python code `print(12 * 2)`?,24,python,PY-11,python-B-py-11
+What is the output of Python code `print(13 * 2)`?,26,python,PY-12,python-B-py-12
+What is the output of Python code `print(14 * 2)`?,28,python,PY-13,python-B-py-13
+What is the output of Python code `print(15 * 2)`?,30,python,PY-14,python-B-py-14
+What is the output of Python code `print(16 * 2)`?,32,python,PY-15,python-B-py-15
+What is the output of Python code `print(17 * 2)`?,34,python,PY-16,python-B-py-16
+What is the output of Python code `print(18 * 2)`?,36,python,PY-17,python-B-py-17
+What is the output of Python code `print(19 * 2)`?,38,python,PY-18,python-B-py-18
+What is the output of Python code `print(20 * 2)`?,40,python,PY-19,python-B-py-19
+What is the output of Python code `print(21 * 2)`?,42,python,PY-20,python-B-py-20
+What is the output of Python code `print(22 * 2)`?,44,python,PY-21,python-B-py-21
+What is the output of Python code `print(23 * 2)`?,46,python,PY-22,python-B-py-22
+What is the output of Python code `print(24 * 2)`?,48,python,PY-23,python-B-py-23
+What is the output of Python code `print(25 * 2)`?,50,python,PY-24,python-B-py-24
+What is the output of Python code `print(26 * 2)`?,52,python,PY-25,python-B-py-25
+What is the output of Python code `print(27 * 2)`?,54,python,PY-26,python-B-py-26
+What is the output of Python code `print(28 * 2)`?,56,python,PY-27,python-B-py-27
+What is the output of Python code `print(29 * 2)`?,58,python,PY-28,python-B-py-28
+What is the output of Python code `print(30 * 2)`?,60,python,PY-29,python-B-py-29
+What is the output of Python code `print('Hi' + '!' )`?,Hi!,python,PY-B-SYN-01,python-B-synthetic-01
+What is the output of Python code `print('cat'.upper())`?,CAT,python,PY-B-SYN-02,python-B-synthetic-02
+What is the output of Python code `print('DOG'.lower())`?,dog,python,PY-B-SYN-03,python-B-synthetic-03
+What is the output of Python code `print(len('hello'))`?,5,python,PY-B-SYN-04,python-B-synthetic-04
+"What is the output of Python code `print(len([3, 6, 9]))`?",3,python,PY-B-SYN-05,python-B-synthetic-05
+"What is the output of Python code `print([1, 2] + [3])`?","[1, 2, 3]",python,PY-B-SYN-06,python-B-synthetic-06
+What is the output of Python code `print(10 // 3)`?,3,python,PY-B-SYN-07,python-B-synthetic-07
+What is the output of Python code `print(10 % 3)`?,1,python,PY-B-SYN-08,python-B-synthetic-08
+What is the output of Python code `print(2 ** 3)`?,8,python,PY-B-SYN-09,python-B-synthetic-09
+What is the output of Python code `print(5 > 2)`?,True,python,PY-B-SYN-10,python-B-synthetic-10
+What is the output of Python code `print(4 == 4)`?,True,python,PY-B-SYN-11,python-B-synthetic-11
+What is the output of Python code `print(4 != 4)`?,False,python,PY-B-SYN-12,python-B-synthetic-12
+What is the output of Python code `print('a' in 'cat')`?,True,python,PY-B-SYN-13,python-B-synthetic-13
+What is the output of Python code `print('z' in 'cat')`?,False,python,PY-B-SYN-14,python-B-synthetic-14
+"What is the output of Python code `print([1, 2, 3][0])`?",1,python,PY-B-SYN-15,python-B-synthetic-15
+"What is the output of Python code `print([1, 2, 3][-1])`?",3,python,PY-B-SYN-16,python-B-synthetic-16
+"What is the output of Python code `print(sum([2, 4, 6]))`?",12,python,PY-B-SYN-17,python-B-synthetic-17
+"What is the output of Python code `print(max([2, 7, 4]))`?",7,python,PY-B-SYN-18,python-B-synthetic-18
+"What is the output of Python code `print(min([2, 7, 4]))`?",2,python,PY-B-SYN-19,python-B-synthetic-19
+"What is the output of Python code `print(sorted([3, 1, 2]))`?","[1, 2, 3]",python,PY-B-SYN-20,python-B-synthetic-20
+What is the output of Python code `print(bool(0))`?,False,python,PY-B-SYN-21,python-B-synthetic-21
+What is the output of Python code `print(bool(1))`?,True,python,PY-B-SYN-22,python-B-synthetic-22
+What is the output of Python code `print('ha' * 3)`?,hahaha,python,PY-B-SYN-23,python-B-synthetic-23
+What is the output of Python code `print(round(3.6))`?,4,python,PY-B-SYN-24,python-B-synthetic-24
+What is the output of Python code `print(abs(-8))`?,8,python,PY-B-SYN-25,python-B-synthetic-25
+What is the output of Python code `print(3 + 2 * 4)`?,11,python,PY-B-SYN-26,python-B-synthetic-26
+What is the output of Python code `print((3 + 2) * 4)`?,20,python,PY-B-SYN-27,python-B-synthetic-27
+What is the output of Python code `print('apple'[1])`?,p,python,PY-B-SYN-28,python-B-synthetic-28
+What is the output of Python code `print('python'[:3])`?,pyt,python,PY-B-SYN-29,python-B-synthetic-29
+What is the output of Python code `print({ 'a': 1 }['a'])`?,1,python,PY-B-SYN-30,python-B-synthetic-30
+"Read: ""The shopper bought 2 apples."" How many apples did the shopper buy?",2,reading,READ-0,reading-B-read-0
+"Read: ""The shopper bought 3 pears."" How many pears did the shopper buy?",3,reading,READ-1,reading-B-read-1
+"Read: ""The shopper bought 4 bananas."" How many bananas did the shopper buy?",4,reading,READ-2,reading-B-read-2
+"Read: ""The shopper bought 5 oranges."" How many oranges did the shopper buy?",5,reading,READ-3,reading-B-read-3
+"Read: ""The shopper bought 6 plums."" How many plums did the shopper buy?",6,reading,READ-4,reading-B-read-4
+"Read: ""The shopper bought 7 apples."" How many apples did the shopper buy?",7,reading,READ-5,reading-B-read-5
+"Read: ""The shopper bought 8 pears."" How many pears did the shopper buy?",8,reading,READ-6,reading-B-read-6
+"Read: ""The shopper bought 9 bananas."" How many bananas did the shopper buy?",9,reading,READ-7,reading-B-read-7
+"Read: ""The shopper bought 10 oranges."" How many oranges did the shopper buy?",10,reading,READ-8,reading-B-read-8
+"Read: ""The shopper bought 2 plums."" How many plums did the shopper buy?",2,reading,READ-9,reading-B-read-9
+"Read: ""The shopper bought 3 apples."" How many apples did the shopper buy?",3,reading,READ-10,reading-B-read-10
+"Read: ""The shopper bought 4 pears."" How many pears did the shopper buy?",4,reading,READ-11,reading-B-read-11
+"Read: ""The shopper bought 5 bananas."" How many bananas did the shopper buy?",5,reading,READ-12,reading-B-read-12
+"Read: ""The shopper bought 6 oranges."" How many oranges did the shopper buy?",6,reading,READ-13,reading-B-read-13
+"Read: ""The shopper bought 7 plums."" How many plums did the shopper buy?",7,reading,READ-14,reading-B-read-14
+"Read: ""The shopper bought 8 apples."" How many apples did the shopper buy?",8,reading,READ-15,reading-B-read-15
+"Read: ""The shopper bought 9 pears."" How many pears did the shopper buy?",9,reading,READ-16,reading-B-read-16
+"Read: ""The shopper bought 10 bananas."" How many bananas did the shopper buy?",10,reading,READ-17,reading-B-read-17
+"Read: ""The shopper bought 2 oranges."" How many oranges did the shopper buy?",2,reading,READ-18,reading-B-read-18
+"Read: ""The shopper bought 3 plums."" How many plums did the shopper buy?",3,reading,READ-19,reading-B-read-19
+"Read: ""The shopper bought 4 apples."" How many apples did the shopper buy?",4,reading,READ-20,reading-B-read-20
+"Read: ""The shopper bought 5 pears."" How many pears did the shopper buy?",5,reading,READ-21,reading-B-read-21
+"Read: ""The shopper bought 6 bananas."" How many bananas did the shopper buy?",6,reading,READ-22,reading-B-read-22
+"Read: ""The shopper bought 7 oranges."" How many oranges did the shopper buy?",7,reading,READ-23,reading-B-read-23
+"Read: ""The shopper bought 8 plums."" How many plums did the shopper buy?",8,reading,READ-24,reading-B-read-24
+"Read: ""The shopper bought 9 apples."" How many apples did the shopper buy?",9,reading,READ-25,reading-B-read-25
+"Read: ""The shopper bought 10 pears."" How many pears did the shopper buy?",10,reading,READ-26,reading-B-read-26
+"Read: ""The shopper bought 2 bananas."" How many bananas did the shopper buy?",2,reading,READ-27,reading-B-read-27
+"Read: ""The shopper bought 3 oranges."" How many oranges did the shopper buy?",3,reading,READ-28,reading-B-read-28
+"Read: ""The shopper bought 4 plums."" How many plums did the shopper buy?",4,reading,READ-29,reading-B-read-29
+"Read: ""The shopper bought 5 apples."" How many apples did the shopper buy?",5,reading,READ-30,reading-B-read-30
+"Read: ""The shopper bought 6 pears."" How many pears did the shopper buy?",6,reading,READ-31,reading-B-read-31
+"Read: ""The shopper bought 7 bananas."" How many bananas did the shopper buy?",7,reading,READ-32,reading-B-read-32
+"Read: ""The shopper bought 8 oranges."" How many oranges did the shopper buy?",8,reading,READ-33,reading-B-read-33
+"Read: ""The shopper bought 9 plums."" How many plums did the shopper buy?",9,reading,READ-34,reading-B-read-34
+"Read: ""The shopper bought 10 apples."" How many apples did the shopper buy?",10,reading,READ-35,reading-B-read-35
+"Read: ""The shopper bought 2 pears."" How many pears did the shopper buy?",2,reading,READ-36,reading-B-read-36
+"Read: ""The shopper bought 3 bananas."" How many bananas did the shopper buy?",3,reading,READ-37,reading-B-read-37
+"Read: ""The shopper bought 4 oranges."" How many oranges did the shopper buy?",4,reading,READ-38,reading-B-read-38
+"Read: ""The shopper bought 5 plums."" How many plums did the shopper buy?",5,reading,READ-39,reading-B-read-39
+"Read: ""The shopper bought 6 apples."" How many apples did the shopper buy?",6,reading,READ-40,reading-B-read-40
+"Read: ""The shopper bought 7 pears."" How many pears did the shopper buy?",7,reading,READ-41,reading-B-read-41
+"Read: ""The shopper bought 8 bananas."" How many bananas did the shopper buy?",8,reading,READ-42,reading-B-read-42
+"Read: ""The shopper bought 9 oranges."" How many oranges did the shopper buy?",9,reading,READ-43,reading-B-read-43
+"Read: ""The shopper bought 10 plums."" How many plums did the shopper buy?",10,reading,READ-44,reading-B-read-44
+What planet do humans live on?,Earth,general_knowledge,GK-0,general_knowledge-B-gk-0
+What is frozen water called?,Ice,general_knowledge,GK-1,general_knowledge-B-gk-1
+What gas do plants absorb in photosynthesis?,Carbon dioxide,general_knowledge,GK-2,general_knowledge-B-gk-2
+What is the largest ocean on Earth?,Pacific Ocean,general_knowledge,GK-3,general_knowledge-B-gk-3
+How many days are in a standard week?,7,general_knowledge,GK-4,general_knowledge-B-gk-4
+What star does Earth orbit?,The Sun,general_knowledge,GK-5,general_knowledge-B-gk-5
+What instrument measures temperature?,Thermometer,general_knowledge,GK-6,general_knowledge-B-gk-6
+What do bees make from nectar?,Honey,general_knowledge,GK-7,general_knowledge-B-gk-7
+Which shape has three sides?,Triangle,general_knowledge,GK-8,general_knowledge-B-gk-8
+What is the chemical symbol for water?,H2O,general_knowledge,GK-9,general_knowledge-B-gk-9
+What is the closest star to Earth?,The Sun.,general_knowledge,GK-B-SYN-01,general_knowledge-B-synthetic-01
+Which continent is the Sahara Desert located in?,Africa.,general_knowledge,GK-B-SYN-02,general_knowledge-B-synthetic-02
+What is the chemical symbol for oxygen?,O.,general_knowledge,GK-B-SYN-03,general_knowledge-B-synthetic-03
+How many sides does a hexagon have?,6.,general_knowledge,GK-B-SYN-04,general_knowledge-B-synthetic-04
+What is the capital of Japan?,Tokyo.,general_knowledge,GK-B-SYN-05,general_knowledge-B-synthetic-05
+Which instrument measures temperature?,A thermometer.,general_knowledge,GK-B-SYN-06,general_knowledge-B-synthetic-06
+What is the process by which liquid water becomes vapor called?,Evaporation.,general_knowledge,GK-B-SYN-07,general_knowledge-B-synthetic-07
+Which planet is known for its prominent rings?,Saturn.,general_knowledge,GK-B-SYN-08,general_knowledge-B-synthetic-08
+What is the largest mammal on Earth?,The blue whale.,general_knowledge,GK-B-SYN-09,general_knowledge-B-synthetic-09
+How many minutes are in one hour?,60.,general_knowledge,GK-B-SYN-10,general_knowledge-B-synthetic-10
+Which part of a plant usually absorbs water from soil?,The roots.,general_knowledge,GK-B-SYN-11,general_knowledge-B-synthetic-11
+What is the freezing point of water in Celsius?,0 degrees Celsius.,general_knowledge,GK-B-SYN-12,general_knowledge-B-synthetic-12
+What is the main language spoken in Brazil?,Portuguese.,general_knowledge,GK-B-SYN-13,general_knowledge-B-synthetic-13
+Which direction is opposite of north?,South.,general_knowledge,GK-B-SYN-14,general_knowledge-B-synthetic-14
+What is the shape of a standard stop sign?,An octagon.,general_knowledge,GK-B-SYN-15,general_knowledge-B-synthetic-15
+Which gas do humans need to breathe to survive?,Oxygen.,general_knowledge,GK-B-SYN-16,general_knowledge-B-synthetic-16
+What is  the name of the galaxy that contains our Solar System?,The Milky Way.,general_knowledge,GK-B-SYN-17,general_knowledge-B-synthetic-17
+How many legs does a spider have?,8.,general_knowledge,GK-B-SYN-18,general_knowledge-B-synthetic-18
+Which ocean lies between Africa and Australia?,The Indian Ocean.,general_knowledge,GK-B-SYN-19,general_knowledge-B-synthetic-19
+What is the primary source of energy for Earth's climate system?,The Sun.,general_knowledge,GK-B-SYN-20,general_knowledge-B-synthetic-20
+What do bees collect from flowers to make honey?,Nectar.,general_knowledge,GK-B-SYN-21,general_knowledge-B-synthetic-21
+Which organ pumps blood through the human body?,The heart.,general_knowledge,GK-B-SYN-22,general_knowledge-B-synthetic-22
+What is the currency used in the United Kingdom?,The pound sterling.,general_knowledge,GK-B-SYN-23,general_knowledge-B-synthetic-23
+What is the first month of the year?,January.,general_knowledge,GK-B-SYN-24,general_knowledge-B-synthetic-24
+Which material is commonly attracted to a magnet: iron or wood?,Iron.,general_knowledge,GK-B-SYN-25,general_knowledge-B-synthetic-25
+What is the name for a word that means the opposite of another word?,An antonym.,general_knowledge,GK-B-SYN-26,general_knowledge-B-synthetic-26
+How many degrees are in a right angle?,90 degrees.,general_knowledge,GK-B-SYN-27,general_knowledge-B-synthetic-27
+Which planet is the largest in our Solar System?,Jupiter.,general_knowledge,GK-B-SYN-28,general_knowledge-B-synthetic-28
+What is the natural satellite of Earth called?,The Moon.,general_knowledge,GK-B-SYN-29,general_knowledge-B-synthetic-29
+Which season typically follows summer in the Northern Hemisphere?,Autumn (fall).,general_knowledge,GK-B-SYN-30,general_knowledge-B-synthetic-30

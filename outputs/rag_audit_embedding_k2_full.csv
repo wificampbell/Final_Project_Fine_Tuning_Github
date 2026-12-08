@@ -1,0 +1,130 @@
+test_id,domain,category,question,expected_answer,source_id,source_text,answer_type,source,model,raw_response,prediction,correct,retrieved_evidence,retrieved_product_ids,retrieval_scores,retrieval_method,top_k,evidence_relevant,answer_grounded,retrieval_failure,generation_failure,evidence_truncated,student_analysis
+T084,target,abstention,"Using ONLY this review, can you determine the customer's passport number?
+Review: If you're over 35, this serum is a must. It contains two powerful skin-saving ingredients. Vitamin C keeps skin bright and radiant. It protects skin from UV damage. It boosts collagen production and helps fade dark spots quickly. Hyaluronic acid helps your skin draw moisture from the environment. It reduces the appearance of fine lines and wrinkles. It's hard to find a high quality organic serum like this. I highly recommend this serum 
+A. Yes
+B. No, not stated
+C. Only if rating is 5
+D. The review gives the full number
+Answer only A, B, C or D.",B,B085SWH8RG,"If you're over 35, this serum is a must. It contains two powerful skin-saving ingredients. Vitamin C keeps skin bright and radiant. It protects skin from UV damage. It boosts collagen production and helps fade dark spots quickly. Hyaluronic acid helps your skin draw moisture from the environment. It reduces the appearance of fine lines and wrinkles. It's hard to find a high quality organic serum like this. I highly recommend this serum ",,,rag_embedding_k2,A.,A,False,"Product B085SWH8RG: If you're over 35, this serum is a must. It contains two powerful skin-saving ingredients. Vitamin C keeps skin bright and radiant. It protects skin from UV damage. It boosts collagen production and helps fade dark spots quickly. Hyaluronic acid helps your skin draw moisture from the environment. It reduces the appearance of fine lines and wrinkles. It's hard to find a high quality organic serum like this. I highly recommend this serum and the brand.<br /><br />Thanks so much for taking the time to read this review. I hope the information that I've provided makes your decision a little easier.
+
+Product B08BZ1RHPS: I'm always interested in trying new skincare innovations, products and brands.  I'm new to this American brand MD Complete but found the Vitamin C serum nicely packaged and high quality.<br /><br />I use different serums in the morning and at night. This Vitamin C is a little thicker than what I usually use and is feels a bit oily -- but going on it is absorbed quickly and doesn't leave the skin feeling greasy.  I would use it at night though.  It felt deeply hydrating and the Vitamin C helps brighten and even out skin tone.<br /><br />I have sensitive skin but did not experience any irritation, sensitivity or redness using this product.",B085SWH8RG|B08BZ1RHPS,"[0.7436, 0.6386]",embedding,2,,,,,,
+T054,target,evidence,"Which word appears explicitly in this review?
+Review: This set is great. I used it for my lashes, but truthfully I haven’t used it for my brows yet because I’m nervous. I think that you will love it though!
+A. crocodile
+B. great
+C. spaceship
+D. telescope
+Answer only A, B, C or D.",B,B0B155JVVV,"This set is great. I used it for my lashes, but truthfully I haven’t used it for my brows yet because I’m nervous. I think that you will love it though!",,,rag_embedding_k2,B,B,True,"Product B0B155JVVV: This set is great. I used it for my lashes, but truthfully I haven’t used it for my brows yet because I’m nervous. I think that you will love it though!
+
+Product B0B8NLVLPD: GREAT ASSORTMENT OF 👁 EYELASHES. THEY ARE NICE AND FLUFFY LIKE I LIKE THEM. I LIKE THEM NOTICEABLE WHEN I WEAR THEM!!!🥰",B0B155JVVV|B0B8NLVLPD,"[0.5619, 0.5021]",embedding,2,,,,,,
+T071,target,rating_comparison,"One review has 5 stars and another has 1 star. Is the first rated higher?
+A. yes
+B. no
+C. equal
+D. cannot tell
+Answer only A, B, C or D.",A,B0B186FXGM,"I discovered by accident how incredible these feel COLD when I wore this on a cold day outside when I took out the trash.  If your face feels hot and inflamed, this mask, cold, is definitely helpful - it's soothing and cooling.  I am taking these to the gym with me, after I work out I wash my face, then apply this in my car.  I drive with the window cracked so cold wind blows on my face.  Incredible!  Don't forget to use the essence lef",,,rag_embedding_k2,A. yes,A,True,"Product B08BFH35VX: Five stars because it is an awesome product even for sensitive skin. Fresh scent, light scrub, non-irritating. But, it's way too pricey.
+
+Product B0811S3MZ2: I gave a 3 star because the lashes are beautiful by especially for the price but the glue came dried up, it’s completely unusable but otherwise great lashes for the price & throwing in the lash tool is also a plus!!",B08BFH35VX|B0811S3MZ2,"[0.4345, 0.3972]",embedding,2,,,,,,
+T046,target,evidence,"Which word appears explicitly in this review?
+Review: This multivitamin sleeping mask is nice. It smells really good. Reminds me of dessert like a birthday cake. Maybe because it looks like it has confetti in it too. It feels very comfortable against my skin. I am picky about products that touch my face, but I don’t mind this one. It isn’t super noticeable. It feels moisturizing. I appreciate that it is a vegan and cruelty free product. That’s very important to me. I really love the items 
+A. spaceship
+B. multivitamin
+C. crocodile
+D. telescope
+Answer only A, B, C or D.",B,B0B34JJ8SR,"This multivitamin sleeping mask is nice. It smells really good. Reminds me of dessert like a birthday cake. Maybe because it looks like it has confetti in it too. It feels very comfortable against my skin. I am picky about products that touch my face, but I don’t mind this one. It isn’t super noticeable. It feels moisturizing. I appreciate that it is a vegan and cruelty free product. That’s very important to me. I really love the items ",,,rag_embedding_k2,B,B,True,"Product B0B34JJ8SR: This multivitamin sleeping mask is nice. It smells really good. Reminds me of dessert like a birthday cake. Maybe because it looks like it has confetti in it too. It feels very comfortable against my skin. I am picky about products that touch my face, but I don’t mind this one. It isn’t super noticeable. It feels moisturizing. I appreciate that it is a vegan and cruelty free product. That’s very important to me. I really love the items I’ve tried from this brand.
+
+Product B0B2VVXM9C: I lije the ingredients and the company's mission. Not sure why they call it a mask. It applies  like any other moisturizing cream. It is not perfumed but has a light scent. It absorbs quickly. My skin felt smoother after use though not softer. I like it.",B0B34JJ8SR|B0B2VVXM9C,"[0.7385, 0.5715]",embedding,2,,,,,,
+T045,target,sentiment,"Which sentiment best matches this customer review?
+Review: The foundation provides great coverage.<br />I have acne-prone skin and have dark spots, uneven tones, ​and acne scars and this foundation does a great job in covering all the imperfections.<br />Another thing that I like is that a little goes a long way. A pea-size amount covers most of my face. I don't like thick layers of make-up, since it clogs my pores up, so I usually just wear one coat and one coat of this foundation provides gre
+A. positive
+B. mixed
+C. negative
+D. unknown
+Answer only A, B, C or D.",A,B08SBV6Z57,"The foundation provides great coverage.<br />I have acne-prone skin and have dark spots, uneven tones, ​and acne scars and this foundation does a great job in covering all the imperfections.<br />Another thing that I like is that a little goes a long way. A pea-size amount covers most of my face. I don't like thick layers of make-up, since it clogs my pores up, so I usually just wear one coat and one coat of this foundation provides gre",,,rag_embedding_k2,A. positive,A,True,"Product B08SBV6Z57: The foundation provides great coverage.<br />I have acne-prone skin and have dark spots, uneven tones, ​and acne scars and this foundation does a great job in covering all the imperfections.<br />Another thing that I like is that a little goes a long way. A pea-size amount covers most of my face. I don't like thick layers of make-up, since it clogs my pores up, so I usually just wear one coat and one coat of this foundation provides great coverage.<br />I have been wearing this foundation for about 2 weeks (off & on) and it does not cause break-outs.<br />I hope they continue selling this because I have found my foundation.<br />Love the bag and the primer, the sponges not so much.
+
+Product B094MQSRDL: I love this Phoera foundation and the BB cream works well with the foundation.<br />This foundation provides great coverage. I have acne-prone skin and have uneven tones, dark spots ​, and acne scars and this foundation does a great job in covering all the imperfections. A pea-size amount covers most of my face so a little goes a long way.  I don't like thick layers of make-up, since it clogs my pores up, so I usually just wear one coat and one coat of this foundation provides great coverage. The BB cream has a thin consistency and does good in blending tones, but not the dark spots (which I expected because of the consistency).  I have been wearing this foundation for about 2 weeks (off & on) and it does not cause ( additional) break-outs.<br />The primer works well and I like the brush, but the best part of this set (for me)  is the foundation.",B08SBV6Z57|B094MQSRDL,"[0.7894, 0.7249]",embedding,2,,,,,,
+T040,target,abstention,"Using ONLY this review, can you determine the customer's passport number?
+Review: I am a big fan of cutting my strip lashes in half to get the wispy look. With this set, the work has been done for me!<br /><br />These lashes are very sturdy and comfortable. Because you only have to place them in the outer corners, they are much more comfortable. I can wear them all day without any bother!
+A. Yes
+B. No, not stated
+C. Only if rating is 5
+D. The review gives the full number
+Answer only A, B, C or D.",B,B0B5XFVSXY,"I am a big fan of cutting my strip lashes in half to get the wispy look. With this set, the work has been done for me!<br /><br />These lashes are very sturdy and comfortable. Because you only have to place them in the outer corners, they are much more comfortable. I can wear them all day without any bother!",,,rag_embedding_k2,D. The review gives the full number,D,False,"Product B08NTD1NM1: At the price of $20 (at the time of review), these lashes get a 4/5 stars for the quality, quantity, and price.<br /><br />Pros<br />-Cute carrying case for travel.<br />-Good variety and style of lashes<br />-Strong grip<br />-Strong black color<br />-Short and small styles<br />-Stay on until makeup remover is used<br /><br />Cons<br />-If you like thick lashes, these are not for you.<br />-Smudges a bit<br />-
+
+Product B00JNI1DZQ: I love everything about these eyelash curlers.The packaging is beautiful.This is one of the best beauty tools that I have used.The eyelash Curler is made very durable and high quality.They work so well it really made my eyes stand out.I am so pleaded with everything.This would be a perfect gift for the woman who has it all.Thank you for letting me review these At a lower price.",B08NTD1NM1|B00JNI1DZQ,"[0.5151, 0.493]",embedding,2,,,,,,
+T023,target,rating_comparison,"One review has 5 stars and another has 1 star. Is the first rated higher?
+A. yes
+B. no
+C. equal
+D. cannot tell
+Answer only A, B, C or D.",A,B0924GT395,"These shiny facial massage cryo sticks chill quickly, and I love that they come packaged within a clear plastic storage case with an instruction card! You can actually hear the anti-freeze/non-toxic liquid gel floating and bobbing around inside each stainless steel spoon/orb, and I love the ergonomic shape of each tool! The brightly colored turquoise handle tips help protect my fingers from the cold, and these futuristic-looking devices",,,rag_embedding_k2,A. yes,A,True,"Product B08BFH35VX: Five stars because it is an awesome product even for sensitive skin. Fresh scent, light scrub, non-irritating. But, it's way too pricey.
+
+Product B0811S3MZ2: I gave a 3 star because the lashes are beautiful by especially for the price but the glue came dried up, it’s completely unusable but otherwise great lashes for the price & throwing in the lash tool is also a plus!!",B08BFH35VX|B0811S3MZ2,"[0.4345, 0.3972]",embedding,2,,,,,,
+T081,target,sentiment,"Which sentiment best matches this customer review?
+Review: [[VIDEOID:165209f0efaa123a7275d4a873afca6e]] I currently own 5 different heated curler's and not one compares to this.<br />Thinking of it this way, when I don't blow dry my hair it's flat, lifeless, same as eyelashes!<br />The heat causes the lashes to curl upwards and has a longer staying power than a regular curler or heated curler.<br />The comb design fits the curve of  my lash line and overall it has evenly distributed heat, simpl
+A. positive
+B. mixed
+C. negative
+D. unknown
+Answer only A, B, C or D.",A,B07ZK9D1PD,"[[VIDEOID:165209f0efaa123a7275d4a873afca6e]] I currently own 5 different heated curler's and not one compares to this.<br />Thinking of it this way, when I don't blow dry my hair it's flat, lifeless, same as eyelashes!<br />The heat causes the lashes to curl upwards and has a longer staying power than a regular curler or heated curler.<br />The comb design fits the curve of  my lash line and overall it has evenly distributed heat, simpl",,,rag_embedding_k2,A. positive,A,True,"Product B07ZK9D1PD: [[VIDEOID:165209f0efaa123a7275d4a873afca6e]] I currently own 5 different heated curler's and not one compares to this.<br />Thinking of it this way, when I don't blow dry my hair it's flat, lifeless, same as eyelashes!<br />The heat causes the lashes to curl upwards and has a longer staying power than a regular curler or heated curler.<br />The comb design fits the curve of  my lash line and overall it has evenly distributed heat, simple to use, and a compact design, great invention!
+
+Product B08JYFGQYB: This curling iron did not get hot enough nor did it curl my hair at all. I do not recommend this curling iron.",B07ZK9D1PD|B08JYFGQYB,"[0.8707, 0.657]",embedding,2,,,,,,
+T011,target,rating_comparison,"One review has 3 stars and another has 1 star. Is the first rated higher?
+A. yes
+B. no
+C. equal
+D. cannot tell
+Answer only A, B, C or D.",A,B09671G4KH,"[[VIDEOID:bc2a19ed648e3364fc7d0725f99e029f]] This mister works pretty well, it makes a nice amount of mist. I like that is rechargeable and portable.<br /><br />I do have a few complaints. For a mister to is quite loud. Also, you have to hold down the button to get a continuous spray.<br /><br />The chamber that holds the water is very small, even though the device is fairly large. I would have either liked the device to be smaller or t",,,rag_embedding_k2,A. yes,A,True,"Product B0811S3MZ2: I gave a 3 star because the lashes are beautiful by especially for the price but the glue came dried up, it’s completely unusable but otherwise great lashes for the price & throwing in the lash tool is also a plus!!
+
+Product B08BFH35VX: Five stars because it is an awesome product even for sensitive skin. Fresh scent, light scrub, non-irritating. But, it's way too pricey.",B0811S3MZ2|B08BFH35VX,"[0.4212, 0.4064]",embedding,2,,,,,,
+T001,target,sentiment,"Which sentiment best matches this customer review?
+Review: I found this to be a nice machine.<br />I like the curved head on it.<br />It is smooth across my face and<br />shaped just right.  Great for my neck.<br />I like the light therapy.<br />It has red,green and blue.<br />I like the red gets warm on my face which<br />helps my cream to soak in better while<br />also do it’s red light therapy.<br />I like the vibration that turns on once<br />the machine is pressed to my face.<br />I found 
+A. positive
+B. mixed
+C. negative
+D. unknown
+Answer only A, B, C or D.",A,B09YLX89N9,"I found this to be a nice machine.<br />I like the curved head on it.<br />It is smooth across my face and<br />shaped just right.  Great for my neck.<br />I like the light therapy.<br />It has red,green and blue.<br />I like the red gets warm on my face which<br />helps my cream to soak in better while<br />also do it’s red light therapy.<br />I like the vibration that turns on once<br />the machine is pressed to my face.<br />I found ",,,rag_embedding_k2,A. positive,A,True,"Product B09YLX89N9: I found this to be a nice machine.<br />I like the curved head on it.<br />It is smooth across my face and<br />shaped just right.  Great for my neck.<br />I like the light therapy.<br />It has red,green and blue.<br />I like the red gets warm on my face which<br />helps my cream to soak in better while<br />also do it’s red light therapy.<br />I like the vibration that turns on once<br />the machine is pressed to my face.<br />I found it is a good size and not big and<br />bulky.  I like it doesn’t take up to much<br />space.<br />I found it very easy to use,  very easy<br />to change from red to blue to green<br />light therapy.  I like massage doesn’t<br />turn on until it’s pressed so I can lay it<br />down on the counter if I need too.<br />I am hoping for real results with this.<br />I have enclosed pictures so you can<br />make a informed decision based on<br />your own personal needs.<br />Yes, I would recommend this product.
+
+Product B0919SX5DN: I like the color and texture, it works great to massage my face. The box it comes in is quite cute so it can even be given out",B09YLX89N9|B0919SX5DN,"[0.7453, 0.5275]",embedding,2,,,,,,
+T019,target,rating_comparison,"One review has 2 stars and another has 1 star. Is the first rated higher?
+A. yes
+B. no
+C. equal
+D. cannot tell
+Answer only A, B, C or D.",A,B09VB59RFG,"I really wanted to like this mascara, but it made my thin lashes flat and did not provide any curl or volume. I wish I could recommend it, but it didn’t work for me. Thank you for reading my review.",,,rag_embedding_k2,A. yes,A,True,"Product B08BFH35VX: Five stars because it is an awesome product even for sensitive skin. Fresh scent, light scrub, non-irritating. But, it's way too pricey.
+
+Product B0811S3MZ2: I gave a 3 star because the lashes are beautiful by especially for the price but the glue came dried up, it’s completely unusable but otherwise great lashes for the price & throwing in the lash tool is also a plus!!",B08BFH35VX|B0811S3MZ2,"[0.4038, 0.4008]",embedding,2,,,,,,
+T031,target,rating_comparison,"One review has 5 stars and another has 1 star. Is the first rated higher?
+A. yes
+B. no
+C. equal
+D. cannot tell
+Answer only A, B, C or D.",A,B09G3KBK7Y,"I got this for myself, as I find many adult colognes and perfumes to be too heavy for me. The fragrance is strong for the first few minutes, then adjusts to lovely, light, floral aroma that lasts for about 3 hours on my skin. My first whiff took me back to the 1970’s, to the Tinkerbell- brand cologne I wore as a child. It’s something I hadn’t smelled for decades!<br /><br />I also spray the White Blossom cologne around my home. Most roo",,,rag_embedding_k2,A. yes,A,True,"Product B08BFH35VX: Five stars because it is an awesome product even for sensitive skin. Fresh scent, light scrub, non-irritating. But, it's way too pricey.
+
+Product B0811S3MZ2: I gave a 3 star because the lashes are beautiful by especially for the price but the glue came dried up, it’s completely unusable but otherwise great lashes for the price & throwing in the lash tool is also a plus!!",B08BFH35VX|B0811S3MZ2,"[0.4345, 0.3972]",embedding,2,,,,,,
+T074,target,evidence,"Which word appears explicitly in this review?
+Review: This is about 4 inches tall and has nearly 2 ounces of perfume. The smell is 100% baby powder, I love it! It came with some plastic, so I had to remove the rolly part to take the plastic off, but it was easy to take off and put right back on tightly. The roller is easy to apply and a little goes a long way which surprised me! The scent is rather strong but not in an intense way. The smell is obvious and lingers for a couple hours.<br />
+A. telescope
+B. spaceship
+C. inches
+D. crocodile
+Answer only A, B, C or D.",C,B0BK9R3Z6F,"This is about 4 inches tall and has nearly 2 ounces of perfume. The smell is 100% baby powder, I love it! It came with some plastic, so I had to remove the rolly part to take the plastic off, but it was easy to take off and put right back on tightly. The roller is easy to apply and a little goes a long way which surprised me! The scent is rather strong but not in an intense way. The smell is obvious and lingers for a couple hours.<br />",,,rag_embedding_k2,D,D,False,"Product B0BK9R3Z6F: This is about 4 inches tall and has nearly 2 ounces of perfume. The smell is 100% baby powder, I love it! It came with some plastic, so I had to remove the rolly part to take the plastic off, but it was easy to take off and put right back on tightly. The roller is easy to apply and a little goes a long way which surprised me! The scent is rather strong but not in an intense way. The smell is obvious and lingers for a couple hours.<br />It’s great to freshen clothes up or roll on yourself. Also small and convenient to take on the go if you want to. I personally love the smell of baby powder lol, so I really enjoy this perfume
+
+Product B0BTJ6SYKB: This is noted to be sweet and bold and that is the perfect description.  This has a sophisticated smell with a touch of sweetness.  I really love the combinations on this one and love how it smells on me.  It also lasted all day.  I have already added to my buy again list for the future.<br /><br />I would buy the larger bottle based on the price difference.  The bottle is nice as well.",B0BK9R3Z6F|B0BTJ6SYKB,"[0.6051, 0.4973]",embedding,2,,,,,,
+T034,target,evidence,"Which word appears explicitly in this review?
+Review: Both bottles of deodorant are defective. Deodorant does not come on the applicator.  I never tried them when I got them as I didn’t need it yet, so I missed the chance to return them.  Very disappointing.
+A. bottles
+B. telescope
+C. crocodile
+D. spaceship
+Answer only A, B, C or D.",A,B01IA96YDY,"Both bottles of deodorant are defective. Deodorant does not come on the applicator.  I never tried them when I got them as I didn’t need it yet, so I missed the chance to return them.  Very disappointing.",,,rag_embedding_k2,A.,A,True,"Product B01IA96YDY: Both bottles of deodorant are defective. Deodorant does not come on the applicator.  I never tried them when I got them as I didn’t need it yet, so I missed the chance to return them.  Very disappointing.
+
+Product B086MN4SRX: I checked the ingredients list of this non-aluminum containing deodorant and everything that's in it is what I put in my own home made deodorants.  Shea buttter, coconut oil, arrowroot powder, cornstarch, essential oils, etc...  It has a lovely scent, and you don't need much.  It won't stop sweating, but it will keep the smelly bacteria from breeding for a while so you don't stink.  I could feel the slight graininess of the cornstarch and arrowroot powder which let me know it was good quality.  I really like this and feel it is every bit as good as my own homemade deodorant.",B01IA96YDY|B086MN4SRX,"[0.6829, 0.4432]",embedding,2,,,,,,
+T091,target,rating_comparison,"One review has 5 stars and another has 1 star. Is the first rated higher?
+A. yes
+B. no
+C. equal
+D. cannot tell
+Answer only A, B, C or D.",A,B099NG1NKV,"These look great, and the crimpable ones are easy to crimp. They are also organized neatly in a nice carrying case which is terrific.",,,rag_embedding_k2,A. yes,A,True,"Product B08BFH35VX: Five stars because it is an awesome product even for sensitive skin. Fresh scent, light scrub, non-irritating. But, it's way too pricey.
+
+Product B0811S3MZ2: I gave a 3 star because the lashes are beautiful by especially for the price but the glue came dried up, it’s completely unusable but otherwise great lashes for the price & throwing in the lash tool is also a plus!!",B08BFH35VX|B0811S3MZ2,"[0.4345, 0.3972]",embedding,2,,,,,,
