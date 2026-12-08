@@ -1,56 +1,159 @@
-# GenAI Model Adaptation — Student Starter
+# Beauty Product Review Analysis: Fine-Tuning and RAG
 
-**FINAL PROJECT RUNS: set `QUICK_TEST=False` in BOTH notebooks.** `True` is for debugging only. Both use the real Amazon CSV; full mode evaluates all benchmark cases.
+## Project Overview
 
-## Provided files
+This project investigates whether fine-tuning and Retrieval-Augmented Generation (RAG) improve a language model's ability to answer questions about Amazon Beauty product reviews while maintaining general-purpose capabilities.
 
-- `01_Fine_Tuning_Student.ipynb`: real CPT/SFT/DPO training according to your previously registered method.
-- `02_RAG_Student.ipynb`: TF-IDF and embedding retrieval with the unchanged model.
-- `project_utils.py`: shared utilities. Keep this beside both notebooks.
-- `data/general_training_pool.csv`: sample instruction-response examples for general-purpose mixing (not a ready CPT natural-text corpus or a DPO preference corpus).
-- `data/evaluation_general_100.csv`: held-out benchmark; **do not train on it**.
-- `data/example_cpt_prose.csv`: *illustrative* natural prose; not a production training dataset.
-- `data/example_dpo_preferences.csv`: *illustrative* preference format; not sufficient real preference-quality evidence.
-- `prepare_{cpt,sft,dpo}_examples.py`: optional converters producing compatible JSONL files.
-- `PROJECT_GUIDELINES.docx`: assignment, timeline, evaluation, deliverables.
+The base model used is **Qwen/Qwen2.5-0.5B-Instruct**. The project compares the base model, fine-tuned models, and a RAG system.
 
-## Add the two real Amazon files to `data/`
+## Repository Contents
 
-`amazon_beauty_reviews.csv` and `amazon_beauty_products.csv` are **not included**; the instructor will supply them. Preserve their original names and format. Both notebooks use real reviews, not synthetic data.
+- `01_Fine_Tuning_Student.ipynb` – Notebook for preparing datasets, fine-tuning models, and evaluating results.
+- `02_RAG_Student.ipynb` – Notebook for implementing and evaluating the RAG system.
+- `project_utils.py` – Shared utility functions.
+- `data/amazon_beauty_reviews.csv` – Original Amazon Beauty review dataset.
+- `prepared/DatabaseA.json` – Original fine-tuning dataset.
+- `prepared/DatasetB.json` – Modified fine-tuning dataset.
+- `prepared/sft_A_train.jsonl` and `prepared/sft_A_validation.jsonl` – Dataset A training and validation files.
+- `prepared/sft_B_train.jsonl` and `prepared/sft_B_validation.jsonl` – Dataset B training and validation files.
+- `outputs/evaluation_benchmark.csv` – Shared evaluation benchmark containing 200 test cases.
+- `outputs/sft_A_loss.csv` – Fine-tuning A training loss history.
+- `outputs/sft_B_loss.csv` – Fine-tuning B training loss history.
+- `models/genai_full_sft_A/` – Fine-tuned Dataset A model directory.
+- `models/genai_full_sft_B/` – Fine-tuned Dataset B model directory.
 
-## Use the tested notebook workflow (default)
+*Note: Some generated files and model checkpoints may be stored in Google Drive rather than directly in this repository.*
 
-Set `DRIVE_PROJECT_PATH` in each notebook, select the method you already registered, run `QUICK_TEST=True` just once to debug, then set `QUICK_TEST=False` for the actual experiments. Keep `DATA_SOURCE='starter'` in Notebook 1 to use its tested built-in preparation.
+## Requirements and Setup
 
-## Use your own prepared training data
+The experiments were developed using Google Colab with a GPU runtime.
 
-Example on a CSV with `prompt,completion` headers:
+Required libraries include:
+
+- Python
+- PyTorch
+- Transformers
+- Datasets
+- PEFT
+- Accelerate
+- Pandas
+- NumPy
+- Scikit-learn
+- Sentence Transformers (for embedding-based RAG experiments)
+
+Install the required packages in Google Colab or your Python environment:
 
 ```bash
-python prepare_sft_examples.py --input data/general_training_pool.csv --run B
+pip install torch transformers datasets peft accelerate pandas numpy scikit-learn sentence-transformers
 ```
 
-Natural-prose CPT example (not Q&A):
+The notebooks use Google Drive to access datasets, prepared files, and saved model checkpoints.
 
-```bash
-python prepare_cpt_examples.py --input data/example_cpt_prose.csv --column text --run A
+To use Google Drive in Colab, run the Drive mounting cell when prompted and ensure the project directory is accessible.
+
+## Running the Notebooks
+
+### 1. Fine-Tuning Notebook
+
+Open `01_Fine_Tuning_Student.ipynb`.
+
+This notebook performs the following tasks:
+
+1. Loads the Amazon Beauty review dataset.
+2. Prepares Dataset A and Dataset B.
+3. Creates training and validation splits.
+4. Fine-tunes the base Qwen model using Supervised Fine-Tuning (SFT).
+5. Saves model checkpoints and training loss logs.
+6. Evaluates the base and fine-tuned models using the shared evaluation benchmark.
+
+**Important:** Set `QUICK_TEST = False` to run the full experiments. Quick testing is intended only for debugging and is not used for final experimental results.
+
+Dataset A represents the original training dataset, while Dataset B incorporates modifications intended to improve training coverage, instruction-following, and general-purpose capabilities.
+
+### 2. RAG Notebook
+
+Open `02_RAG_Student.ipynb`.
+
+This notebook:
+
+1. Loads the Amazon Beauty review data.
+2. Builds a retrieval system using customer reviews.
+3. Retrieves relevant review passages for each question.
+4. Supplies retrieved passages as context to the base language model.
+5. Evaluates RAG responses using the shared evaluation benchmark.
+6. Saves evaluation results and raw model responses.
+
+The notebook investigates both TF-IDF and embedding-based retrieval approaches.
+
+The RAG implementation uses the base model with retrieved review passages rather than loading the fine-tuned SFT checkpoints.
+
+## Loading the Fine-Tuned Models
+
+The fine-tuned models are saved in their respective model directories.
+
+The following example uses Hugging Face Transformers to load a saved model:
+
+```python
+from transformers import AutoTokenizer, AutoModelForCausalLM
+import torch
+
+model_path = "models/genai_full_sft_B"
+
+tokenizer = AutoTokenizer.from_pretrained(model_path)
+
+model = AutoModelForCausalLM.from_pretrained(
+    model_path,
+    torch_dtype="auto",
+    device_map="auto"
+)
+
+model.eval()
 ```
 
-DPO with **audited** `prompt,chosen,rejected` data:
+To load Dataset A instead, change the model path to:
 
-```bash
-python prepare_dpo_examples.py --input data/my_preferences.csv --run A
+```python
+model_path = "models/genai_full_sft_A"
 ```
 
-In Notebook 1, set `DATA_SOURCE='prepared_files'` and `RUN_ID='A'` or `'B'`. The training code then reads `prepared/{method}_{run}_train.jsonl` and `prepared/{method}_{run}_validation.jsonl` directly. Do not use illustrative datasets as final scientific evidence. You are responsible for making larger, suitable datasets, mixing sources in the desired proportions, documenting provenance, and guarding against product/evaluation leakage. Use the same original Qwen checkpoint for A and B.
+Make sure the selected directory contains the model configuration, tokenizer files, and saved model weights. If the directory contains only training checkpoints, use the completed checkpoint directory instead.
 
-Notebook 2 does **not** train on these JSONL files; it retrieves raw Amazon reviews. Both notebooks must evaluate on identical held-out questions and use `QUICK_TEST=False` for final results. The starter code is recommended, not mandatory. Vibe coding is encouraged with validation and explanation.
+## Evaluation
 
+All models are evaluated using the same 200-question benchmark to support consistent comparisons.
 
-## Mandatory checks before student experiments
+The benchmark covers:
 
-- `QUICK_TEST=False` in **both notebooks** for all final results. `True` is only a short debugging run.
-- After using a converter, change **Notebook 1** to `DATA_SOURCE='prepared_files'` and verify the loaded filenames and counts. The default `starter` option does **not** use your prepared data.
-- For Experiment B, prepare separate `*_B_train.jsonl` and `*_B_validation.jsonl` files and change `RUN_ID='B'`. Train B independently from the original base model.
-- Complete at least two documented forgetting-mitigation attempts before choosing the final B design. See the project guideline and the new notebook instruction section.
-- Notebook 2's RAG corpus remains the raw Amazon reviews; it does not read CPT/SFT/DPO files.
+- Beauty product sentiment
+- Evidence identification
+- Rating comparisons
+- Abstention when evidence is insufficient
+- General knowledge
+- Mathematics
+- Python
+- Reading comprehension
+
+Evaluation results include accuracy comparisons, raw model responses, and failure analyses.
+
+## Training Logs
+
+Training loss histories are provided in:
+
+- `outputs/sft_A_loss.csv`
+- `outputs/sft_B_loss.csv`
+
+These files can be used to examine training progress and compare loss behavior across the two fine-tuning experiments.
+
+## Reproducibility
+
+To reproduce the experiments:
+
+1. Set up Google Colab with a GPU runtime.
+2. Make the project datasets and utility files accessible.
+3. Run the fine-tuning notebook with `QUICK_TEST = False`.
+4. Save the resulting model checkpoints and training logs.
+5. Run the RAG notebook using the original review dataset.
+6. Evaluate the systems using the shared 200-question benchmark.
+7. Compare the base model, original FT-A, modified FT-A, FT-B, and RAG results.
+
+All experiments use the same base model and shared evaluation benchmark to support a consistent comparison.
